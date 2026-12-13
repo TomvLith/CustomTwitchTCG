@@ -1036,9 +1036,18 @@
       "card_140",
       "card_026",
       "card_009",
-      "card_042"
+      "card_042",
+      "card_016",
+      "card_022",
+      "card_163",
+      "card_066",
+      "card_059",
+      "card_078",
+      "card_038",
+      "card_088",
+      "card_163"
     ],
-    "lastUpdated": "2026-10-30T18:52:23.4043271Z"
+    "lastUpdated": "2026-12-13T14:12:53.8762186Z"
   },
   {
     "username": "PrismaPlasmatischesLamar",
@@ -1990,5 +1999,14 @@
       "card_034"
     ],
     "lastUpdated": "2026-11-02T18:19:16.5385837Z"
+  },
+  {
+    "username": "Duckvinduck_",
+    "cardIds": [
+      "card_042",
+      "card_101",
+      "card_163"
+    ],
+    "lastUpdated": "2026-12-13T14:09:25.9017808Z"
   }
 ]
