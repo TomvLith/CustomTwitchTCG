@@ -1297,5 +1297,12 @@
     "description": "",
     "image": "images/custom3.png",
     "rarity": "custom3"
+  },
+                  {
+    "id": "card_164",
+    "name": "BdayTom",
+    "description": "",
+    "image": "images/custom4.png",
+    "rarity": "custom4"
   }
 ]
