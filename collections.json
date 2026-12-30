@@ -367,9 +367,21 @@
       "card_070",
       "card_066",
       "card_093",
-      "card_081"
+      "card_081",
+      "card_027",
+      "card_041",
+      "card_133",
+      "card_024",
+      "card_011",
+      "card_164",
+      "card_005",
+      "card_137",
+      "card_129",
+      "card_070",
+      "card_112",
+      "card_154"
     ],
-    "lastUpdated": "2026-10-09T16:03:14.8783107Z"
+    "lastUpdated": "2026-12-30T17:22:12.2915342Z"
   },
   {
     "username": "duckvinduc",
@@ -1048,9 +1060,15 @@
       "card_078",
       "card_038",
       "card_088",
-      "card_163"
+      "card_163",
+      "card_025",
+      "card_067",
+      "card_134",
+      "card_055",
+      "card_052",
+      "card_087"
     ],
-    "lastUpdated": "2026-12-13T14:12:53.8762186Z"
+    "lastUpdated": "2026-12-30T16:55:10.8521780Z"
   },
   {
     "username": "PrismaPlasmatischesLamar",
@@ -1675,9 +1693,39 @@
       "card_033",
       "card_003",
       "card_051",
-      "card_163"
+      "card_163",
+      "card_043",
+      "card_048",
+      "card_135",
+      "card_085",
+      "card_121",
+      "card_151",
+      "card_008",
+      "card_079",
+      "card_088",
+      "card_064",
+      "card_113",
+      "card_144",
+      "card_020",
+      "card_125",
+      "card_153",
+      "card_014",
+      "card_020",
+      "card_093",
+      "card_061",
+      "card_095",
+      "card_110",
+      "card_034",
+      "card_027",
+      "card_118",
+      "card_037",
+      "card_121",
+      "card_136",
+      "card_009",
+      "card_055",
+      "card_164"
     ],
-    "lastUpdated": "2026-12-17T19:47:08.7495384Z"
+    "lastUpdated": "2026-12-30T16:49:14.6295462Z"
   },
   {
     "username": "rayyanetereborn",
@@ -1699,9 +1747,12 @@
       "card_073",
       "card_028",
       "card_049",
-      "card_145"
+      "card_145",
+      "card_065",
+      "card_108",
+      "card_093"
     ],
-    "lastUpdated": "2026-10-14T11:49:48.5208312Z"
+    "lastUpdated": "2026-12-30T17:05:18.1004479Z"
   },
   {
     "username": "Tr3mygd",
@@ -1735,9 +1786,12 @@
       "card_001",
       "card_071",
       "card_061",
-      "card_032"
+      "card_032",
+      "card_115",
+      "card_084",
+      "card_164"
     ],
-    "lastUpdated": "2026-09-14T19:04:58.0516124Z"
+    "lastUpdated": "2026-12-30T16:50:22.9336708Z"
   },
   {
     "username": "dandaloria",
@@ -1879,9 +1933,21 @@
       "card_149",
       "card_023",
       "card_112",
-      "card_133"
+      "card_133",
+      "card_142",
+      "card_157",
+      "card_164",
+      "card_006",
+      "card_133",
+      "card_148",
+      "card_048",
+      "card_006",
+      "card_164",
+      "card_045",
+      "card_015",
+      "card_081"
     ],
-    "lastUpdated": "2026-11-04T12:44:22.1364990Z"
+    "lastUpdated": "2026-12-30T17:15:03.9164471Z"
   },
   {
     "username": "marisriracha",
@@ -2026,8 +2092,26 @@
       "card_163",
       "card_002",
       "card_049",
-      "card_085"
+      "card_085",
+      "card_050",
+      "card_054",
+      "card_164",
+      "card_088",
+      "card_079",
+      "card_132",
+      "card_019",
+      "card_032",
+      "card_147"
     ],
-    "lastUpdated": "2026-12-15T20:12:45.8491564Z"
+    "lastUpdated": "2026-12-30T17:11:05.1345872Z"
+  },
+  {
+    "username": "gojo_saturost",
+    "cardIds": [
+      "card_015",
+      "card_054",
+      "card_126"
+    ],
+    "lastUpdated": "2026-12-30T17:16:53.9634750Z"
   }
 ]
