@@ -1304,5 +1304,12 @@
     "description": "",
     "image": "images/custom4.png",
     "rarity": "custom4"
+  },
+                    {
+    "id": "card_165",
+    "name": "Beast",
+    "description": "",
+    "image": "images/custom5.png",
+    "rarity": "custom5"
   }
 ]
